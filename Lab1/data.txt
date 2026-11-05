@@ -12,8 +12,8 @@ psql -U student -d uni -h localhost
 
 \dt
 
-\d table_name
+\d+ table_name
 
 SELECT * FROM table_name;
 
-DROP TABLE IF EXISTS faculties, groups, students, teachers, discipline, register CASCADE;
+DROP TABLE IF EXISTS faculties, groups, students, teachers, discipline, teacher_discipline, register CASCADE;
