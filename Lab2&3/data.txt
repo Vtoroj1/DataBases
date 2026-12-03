@@ -10,6 +10,8 @@ psql -U student -d uni -h localhost
 
 \i constraints_test.sql
 
+\i lab3.sql
+
 \dt
 
 \d+ table_name
